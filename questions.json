@@ -1,0 +1,165 @@
+{
+  "heading": "G3_Line, Rays and Interval",
+  "topics": [
+    {
+      "heading": "Line, Rays and Interval",
+      "questions": [
+  {
+    "questionNo": "Q1",
+    "question": ["Sarah saw a staircase going upward in a building.<br>What type of line does the staircase show?"],
+    "options": [
+      {"text": "Curved line"},
+      {"text": "Slanting line"},
+      {"text": "Standing line"},
+      {"text": "Sleeping line"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": "Q2",
+    "question": ["Jason looked at a straight road stretching from left to right.<br><img width='60%' src='./assests/images/question/2.png'><br>What type of line is this?"],
+    "options": [
+      {"text": "Standing line"},
+      {"text": "Sleeping line"},
+      {"text": "Curved line"},
+      {"text": "Slanting line"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": ["Sarah saw a bent wire shaped like an arc.<br><img width='60%' src='./assests/images/question/3.png'><br>What type of line is formed?"],
+    "options": [
+      {"text": "Slanting line"},
+      {"text": "Standing line"},
+      {"text": "Sleeping line"},
+      {"text": "Curved line"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": ["While walking, Jason drew a straight line from top to bottom on the wall.<br>He says this is a sleeping line.<br>Is he correct or not?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": "Q5",
+    "question": ["Sarah drew a straight line from left to right in her notebook.<br>She says this is a slanting line.<br>Is she correct or not?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": "Q6",
+    "question": ["Jason drew a curved line on the ground.<br>He says this is a curved line.<br>Is he correct or not?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": "Q7",
+    "question": ["Sarah saw a straight path that has a start point but no end.<br>What is it called?"],
+    "options": [
+      {"text": "Line"},
+      {"text": "Ray"},
+      {"text": "Line segment"},
+      {"text": "Curve"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": "Q8",
+    "question": ["While exploring the town, Sarah drew a straight figure that goes on forever in both directions.<br>What is it called?"],
+    "options": [
+      {"text": "Line"},
+      {"text": "Ray"},
+      {"text": "Line segment"},
+      {"text": "Curve"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": "Q9",
+    "question": ["While walking, Jason drew a figure that has two endpoints and does not go on forever.<br>What is it called?"],
+    "options": [
+      {"text": "Ray"},
+      {"text": "Line"},
+      {"text": "Line segment"},
+      {"text": "Curve"}
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": "Q10",
+    "question": ["While walking in the town, Sarah saw a straight edge of a ruler with two ends.<br><img width='30%' src='./assests/images/question/10.png'><br>This is called a <drop>_____</drop>."],
+    "type": "drop-down",
+    "operators": ["Line","Ray","Line Segment"],
+    "input": [""],
+    "answer": ["Line Segment"]
+  },
+  {
+    "questionNo": "Q11",
+    "question": ["Jason saw a straight railway track that keeps going in both directions.<br><img width='35%' src='./assests/images/question/11.png'><br>This is called a <drop>_____</drop>."],
+    "type": "drop-down",
+    "operators": ["Line","Ray","Line Segment"],
+    "input": [""],
+    "answer": ["Line"]
+  },
+  {
+    "questionNo": "Q12",
+    "question": ["Sarah saw a beam of light coming from a lighthouse. It starts from one point and goes in one direction.<br><img width='30%' src='./assests/images/question/12.png'><br>This is called a <drop>_____</drop>."],
+    "type": "drop-down",
+    "operators": ["Line","Ray","Line Segment"],
+    "input": [""],
+    "answer": ["Ray"]
+  },
+  {
+    "questionNo": "Q13",
+    "question": ["At a bookstore, Sarah saw the edge of a book.<br>Who is correct?"],
+    "options": [
+      {"text": "Sarah"},
+      {"text": "Jason"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": "Q14",
+    "question": ["Jason saw a beam of light coming from a projector.<br>Sarah says it is a line.<br>Jason says it is a ray.<br>Who is correct?"],
+    "options": [
+      {"text": "Sarah"},
+      {"text": "Jason"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": "Q15",
+    "question": ["While walking in the town, Sarah saw a long straight road that keeps going ahead.<br>Sarah says it is a line segment.<br>Jason says it is a line.<br>Who is correct?"],
+    "options": [
+      {"text": "Sarah"},
+      {"text": "Jason"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/15.png"
+  }
+]
+
+    }
+  ]
+}
